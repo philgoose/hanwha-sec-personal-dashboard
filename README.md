@@ -2,9 +2,9 @@
 
 > AI와 함께 코딩하는 5일 집중 교육 프로그램
 
-[![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-Live-brightgreen?style=flat-square&logo=github)](https://your-username.github.io/vibe-coding-bootcamp)
+[![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-Live-brightgreen?style=flat-square&logo=github)](https://github.com/philgoose/hanwha-sec-personal-dashboard)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
-[![Tools](https://img.shields.io/badge/Tools-100%25_Free-gold?style=flat-square)](https://claude.ai)
+[![Tools](https://img.shields.io/badge/Tools-Free_Tier-gold?style=flat-square)](https://claude.ai)
 
 ---
 
@@ -12,13 +12,13 @@
 
 **한화투자증권** 직원들을 위한 **바이브코딩(Vibe Coding)** 5일 집중 교육 프로그램입니다.  
 코딩 경험이 전혀 없어도, AI 도구를 활용해 실제로 작동하는 금융 서비스를 만들 수 있습니다.  
-모든 과정은 **무료 도구**만 사용합니다.
+무료 이용 범위 내에서 실습 설계를 권장하며, 서비스별 사용량과 요금 정책은 실행 시 확인합니다.
 
 ---
 
 ## 🌐 라이브 데모
 
-👉 **[부트캠프 공식 페이지 열기](https://your-username.github.io/vibe-coding-bootcamp)**
+👉 **[부트캠프 공식 페이지 열기](https://github.com/philgoose/hanwha-sec-personal-dashboard)**
 
 ---
 
@@ -89,7 +89,7 @@ python -m http.server 8080
 
 1. 이 저장소를 Fork
 2. Settings → Pages → Source: `main` branch, `/ (root)` 선택
-3. `https://your-username.github.io/vibe-coding-bootcamp` 접속!
+3. `https://github.com/philgoose/hanwha-sec-personal-dashboard` 접속!
 
 ---
 
@@ -165,3 +165,35 @@ MIT License — 자유롭게 사용, 수정, 배포하세요.
   <strong>Made with 🤖 AI × 💛 한화투자증권 · 2025</strong><br/>
   <em>코딩의 미래는 AI와 함께합니다</em>
 </div>
+
+## 2026-12-28 · 사용자 중심 개선
+
+5일 바이브코딩 과정을 실무 금융 데모 중심으로 학습합니다.
+
+**[사용 안내 및 직접 검수 도구 열기](guide.html)** — 단계별 시나리오, 검수 체크리스트, 검수 TXT 내려받기.
+
+### 실제 사용 흐름
+1. 1일 문제 정의·가상 데이터
+2. 2일 화면 설계
+3. 3일 API 구조
+4. 4일 검수
+5. 5일 발표
+
+### 검수할 항목
+- [ ] 실행 코드
+- [ ] 비밀 키 미포함
+- [ ] 샘플 거래 데이터
+- [ ] 모바일 화면 검수
+
+### 사용 범위
+특정 금융기관의 공식 교육 또는 추천 상품이 아닙니다. 무료 한도·정책은 제공업체에서 확인.
+
+공식 원문 확인: [KRX 정보데이터시스템](https://data.krx.co.kr/) · [금융감독원 DART](https://dart.fss.or.kr/)
+
+### UI/UX 참고 자료
+- [Primer CSS](https://github.com/primer/css) — 디자인 토큰과 명확한 컨트롤 계층 참고 (MIT).
+- [Tabler](https://github.com/tabler/tabler) — 반응형 대시보드·카드·상태 표시 패턴 참고.
+- [W3C WCAG 2.2: Focus Visible](https://www.w3.org/WAI/WCAG22/Understanding/focus-visible), [Target Size](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum) — 키보드 초점과 조작 대상 크기 참고.
+
+위 자료의 설계 원칙만 참고하여 자체 코드를 작성했으며 원본 UI·이미지·라이브러리 코드의 복제나 새로운 외부 의존성 추가는 하지 않았습니다.
+

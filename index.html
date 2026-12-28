@@ -513,6 +513,15 @@
     }
     .reveal.visible { opacity: 1; transform: translateY(0); }
   </style>
+
+<style id="fg-accessibility-20261228">/* Local accessibility baseline, independent of external frameworks. */
+:where(a[href],button,input,select,textarea,summary,[tabindex]):focus-visible{outline:3px solid #f3b94d!important;outline-offset:3px;box-shadow:0 0 0 1px #14264a!important}
+:where(button,a[href],summary){-webkit-tap-highlight-color:rgba(243,185,77,.28)}
+.fg-guide-link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:7px 12px;border:1px solid #b6c5da;border-radius:8px;background:#f9fbff;color:#14264a!important;font:600 13px/1.4 system-ui,sans-serif;text-decoration:none!important;gap:8px;white-space:normal}
+.fg-guide-link:hover{background:#f3b94d}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}button,a,input,select,textarea{transition-duration:.01ms!important}}
+@media print{.fg-guide-link{display:none!important}}
+</style>
 </head>
 <body>
 
@@ -597,7 +606,7 @@
   <div class="why-grid">
     <div class="why-card reveal">
       <div class="why-icon">🚀</div>
-      <h3>10배 빠른 개발</h3>
+      <h3>반복 개발 시간 단축 실습</h3>
       <p>AI 페어 프로그래밍으로 아이디어에서 동작하는 프로토타입까지 시간이 아닌 분 단위로 완성합니다.</p>
     </div>
     <div class="why-card reveal">
@@ -607,7 +616,7 @@
     </div>
     <div class="why-card reveal">
       <div class="why-icon">💰</div>
-      <h3>100% 무료 도구</h3>
+      <h3>무료 이용 범위 내 도구</h3>
       <p>Claude.ai, GitHub, Vercel, VS Code 모두 무료 플랜으로 실제 서비스 수준의 결과물을 만들 수 있습니다.</p>
     </div>
     <div class="why-card reveal">
@@ -1267,7 +1276,7 @@
       <a href="https://github.com" style="color:var(--gold);text-decoration:none;font-size:0.8rem">GitHub Repository →</a>
     </p>
   </div>
-</footer>
+<div style="margin:12px 0"><a class="fg-guide-link" href="guide.html" target="_blank" rel="noopener noreferrer">사용 안내 · 검수</a></div></footer>
 
 <script>
   // ── PROGRESS BAR
